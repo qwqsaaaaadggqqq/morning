@@ -1,6 +1,6 @@
 window.SCHEDULE = {
  "group": "24290907/3093",
- "updated": "2026-12-14T03:42+03:00",
+ "updated": "2026-12-14T21:54+03:00",
  "lessons": [
   {
    "date": "2026-12-14",
@@ -52,8 +52,8 @@ window.SCHEDULE = {
    "sub": 0,
    "subject": "МДК.01.01 Разработка программных модулей",
    "teacher": "Ильин Ю.П.",
-   "aud": "",
-   "campus": "",
+   "aud": "ВЦ 341",
+   "campus": "Э",
    "note": "",
    "zam": 1
   },
@@ -63,8 +63,8 @@ window.SCHEDULE = {
    "sub": 0,
    "subject": "МДК.01.01 Разработка программных модулей",
    "teacher": "Ильин Ю.П.",
-   "aud": "",
-   "campus": "",
+   "aud": "ВЦ 341",
+   "campus": "Э",
    "note": "",
    "zam": 0
   },
@@ -74,8 +74,8 @@ window.SCHEDULE = {
    "sub": 0,
    "subject": "Програм. в 1С:Предпр. 8",
    "teacher": "Челищева Л.Н.",
-   "aud": "",
-   "campus": "",
+   "aud": "ВЦ 347",
+   "campus": "Э",
    "note": "",
    "zam": 0
   },
@@ -85,8 +85,8 @@ window.SCHEDULE = {
    "sub": 0,
    "subject": "Програм. в 1С:Предпр. 8",
    "teacher": "Челищева Л.Н.",
-   "aud": "",
-   "campus": "",
+   "aud": "ВЦ 347",
+   "campus": "Э",
    "note": "",
    "zam": 0
   },
