@@ -1,6 +1,6 @@
 window.SCHEDULE = {
  "group": "24290907/3093",
- "updated": "2026-12-16T22:23+03:00",
+ "updated": "2026-12-17T12:30+03:00",
  "lessons": [
   {
    "date": "2026-12-14",
@@ -149,34 +149,34 @@ window.SCHEDULE = {
    "date": "2026-12-18",
    "n": 1,
    "sub": 0,
-   "subject": "Психология общения",
+   "subject": "ОТМЕНА",
    "teacher": "Саитова В.С.",
    "aud": "",
    "campus": "",
    "note": "",
-   "zam": 0
+   "zam": 1
   },
   {
    "date": "2026-12-18",
    "n": 2,
    "sub": 0,
-   "subject": "Психология общения",
+   "subject": "ОТМЕНА",
    "teacher": "Саитова В.С.",
    "aud": "",
    "campus": "",
    "note": "",
-   "zam": 0
+   "zam": 1
   },
   {
    "date": "2026-12-18",
    "n": 3,
    "sub": 0,
-   "subject": "Психология общения",
+   "subject": "ОТМЕНА",
    "teacher": "Саитова В.С.",
    "aud": "",
    "campus": "",
    "note": "",
-   "zam": 0
+   "zam": 1
   },
   {
    "date": "2026-12-19",
