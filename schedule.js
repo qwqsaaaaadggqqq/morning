@@ -1,6 +1,6 @@
 window.SCHEDULE = {
  "group": "24290907/3093",
- "updated": "2026-12-18T12:20+03:00",
+ "updated": "2026-12-18T19:40+03:00",
  "lessons": [
   {
    "date": "2026-12-14",
@@ -228,8 +228,8 @@ window.SCHEDULE = {
    "sub": 1,
    "subject": "ЭКЗАМЕН ПМ.12.01 \"ЦИФР.КУРАТОР\"",
    "teacher": "Рябова В.В.",
-   "aud": "",
-   "campus": "",
+   "aud": "301",
+   "campus": "Э",
    "note": "",
    "zam": 0
   },
@@ -239,8 +239,8 @@ window.SCHEDULE = {
    "sub": 2,
    "subject": "ЭКЗАМЕН ПМ.12.01 \"ЦИФР.КУРАТОР\"",
    "teacher": "Андреев В.А.",
-   "aud": "",
-   "campus": "",
+   "aud": "301",
+   "campus": "Э",
    "note": "",
    "zam": 0
   },
@@ -250,8 +250,8 @@ window.SCHEDULE = {
    "sub": 1,
    "subject": "ЭКЗАМЕН ПМ.12.01 \"ЦИФР.КУРАТОР\"",
    "teacher": "Рябова В.В.",
-   "aud": "",
-   "campus": "",
+   "aud": "301",
+   "campus": "Э",
    "note": "",
    "zam": 0
   },
@@ -261,8 +261,8 @@ window.SCHEDULE = {
    "sub": 2,
    "subject": "ЭКЗАМЕН ПМ.12.01 \"ЦИФР.КУРАТОР\"",
    "teacher": "Андреев В.А.",
-   "aud": "",
-   "campus": "",
+   "aud": "301",
+   "campus": "Э",
    "note": "",
    "zam": 0
   },
@@ -272,8 +272,8 @@ window.SCHEDULE = {
    "sub": 1,
    "subject": "ЭКЗАМЕН ПМ.12.01 \"ЦИФР.КУРАТОР\"",
    "teacher": "Рябова В.В.",
-   "aud": "",
-   "campus": "",
+   "aud": "301",
+   "campus": "Э",
    "note": "",
    "zam": 0
   },
@@ -283,8 +283,8 @@ window.SCHEDULE = {
    "sub": 2,
    "subject": "ЭКЗАМЕН ПМ.12.01 \"ЦИФР.КУРАТОР\"",
    "teacher": "Андреев В.А.",
-   "aud": "",
-   "campus": "",
+   "aud": "301",
+   "campus": "Э",
    "note": "",
    "zam": 0
   },
