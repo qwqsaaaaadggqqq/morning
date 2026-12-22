@@ -1,6 +1,6 @@
 window.SCHEDULE = {
  "group": "24290907/3093",
- "updated": "2026-12-22T12:58+03:00",
+ "updated": "2026-12-22T20:54+03:00",
  "lessons": [
   {
    "date": "2026-12-14",
@@ -305,7 +305,7 @@ window.SCHEDULE = {
    "sub": 0,
    "subject": "ЭКЗАМЕН КС",
    "teacher": "Ольнев А.А.",
-   "aud": "",
+   "aud": "ВЦ 349",
    "campus": "Э",
    "note": "",
    "zam": 0
@@ -316,7 +316,7 @@ window.SCHEDULE = {
    "sub": 0,
    "subject": "ЭКЗАМЕН КС",
    "teacher": "Ольнев А.А.",
-   "aud": "",
+   "aud": "ВЦ 349",
    "campus": "Э",
    "note": "",
    "zam": 0
