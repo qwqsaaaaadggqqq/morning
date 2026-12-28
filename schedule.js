@@ -1,6 +1,6 @@
 window.SCHEDULE = {
  "group": "24290907/3093",
- "updated": "2026-12-28T14:04+03:00",
+ "updated": "2026-12-29T02:16+03:00",
  "lessons": [
   {
    "date": "2026-12-14",
@@ -327,7 +327,7 @@ window.SCHEDULE = {
    "sub": 0,
    "subject": "МДК.01.01 Разработка ПМ",
    "teacher": "Ильин Ю.П.",
-   "aud": "",
+   "aud": "ВЦ 347",
    "campus": "Э",
    "note": "",
    "zam": 0
@@ -338,7 +338,7 @@ window.SCHEDULE = {
    "sub": 0,
    "subject": "МДК.01.01 Разработка ПМ",
    "teacher": "Ильин Ю.П.",
-   "aud": "",
+   "aud": "ВЦ 347",
    "campus": "Э",
    "note": "",
    "zam": 0
@@ -360,7 +360,7 @@ window.SCHEDULE = {
    "sub": 0,
    "subject": "Психология общения",
    "teacher": "Назаров Д.А.",
-   "aud": "",
+   "aud": "315",
    "campus": "Э",
    "note": "",
    "zam": 0
